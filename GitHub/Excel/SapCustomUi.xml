@@ -1,0 +1,63 @@
+<!-- This code was created by Alex Gillen at Anglepoint on the SAP team June 2025 -->
+
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" >
+<ribbon>
+<tabs>
+<tab id="CustomTabSAP" getLabel="GetLabel_SAP" insertAfterMso="TabDeveloper">
+
+    <group id="GroupA" getVisible="GetVisible_SAP" getLabel="GetLabel_SAP">
+        <button id="aButton01" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton02" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton03" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton04" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton05" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton06" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton07" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton08" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton09" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="aButton10" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+    </group>
+
+    <group id="GroupB" getVisible="GetVisible_SAP" getLabel="GetLabel_SAP">
+        <button id="bButton01" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton02" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton03" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton04" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton05" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton06" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton07" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton08" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton09" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="bButton10" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+    </group>
+
+    <group id="GroupC" getVisible="GetVisible_SAP" getLabel="GetLabel_SAP">
+        <button id="cButton01" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton02" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton03" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton04" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton05" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton06" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton07" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton08" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton09" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="cButton10" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+    </group>
+
+    <group id="GroupD" getVisible="GetVisible_SAP" getLabel="GetLabel_SAP">
+        <button id="dButton01" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton02" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton03" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton04" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton05" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton06" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton07" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton08" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton09" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+        <button id="dButton10" getLabel="GetLabel_SAP" onAction="RunMacro_SAP" getImage="GetImage_SAP" getSize="GetSize_SAP" getScreentip="GetScreentip_SAP" getVisible="GetVisible_SAP" />
+    </group>
+
+</tab>
+</tabs>
+</ribbon>
+</customUI>
